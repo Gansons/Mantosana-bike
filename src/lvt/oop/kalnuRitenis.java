@@ -1,11 +1,11 @@
 package lvt.oop;
 
-public class kalnuRitenis extends Velosipeds{
+public class KalnuRitenis extends Velosipeds{
 	private int iestatAtrums;
 	private boolean atsperes;
 	
 	//konstruktors
-	public kalnuRitenis(int iestatAtrums, boolean atsperes,
+	public KalnuRitenis(int iestatAtrums, boolean atsperes,
 			int ritenaD, int sedeklaPoz, double cena, String razotajs) {
 		super(ritenaD, sedeklaPoz, cena, razotajs);
 		this.iestatAtrums = iestatAtrums;
@@ -23,7 +23,7 @@ public class kalnuRitenis extends Velosipeds{
 		return "Riteņa ražotājs: "+noteiktRaz()+
 				"\nRiteņa cena: "+noteiktCenu()+
 				"\nRiteņa leilums collās: "+noteiktRitenaD()+
-				"\nIEstatītais sēdekļa garums: "+noteiktSedeklaPoz()+
+				"\nIestatītais sēdekļa garums: "+noteiktSedeklaPoz()+
 				"\nKustības ātrums: "+noteiktAtr()+"m/s"+
 				"\nIestatītais ātrums: "+noteiktIestatAtr()+
 				"\nPapildus amortizācija: "+((atsperes)? "Ir": "Nav");
